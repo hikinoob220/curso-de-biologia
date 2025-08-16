@@ -1,0 +1,20 @@
+/*seletor para estilizar o titulo h1*/
+h1 { 
+    color: rgb(51, 255, 0); /*cor do texto*/
+}
+body{
+    background-image: url(floresta.jpg);
+    background-position: center;
+    background-size: cover;
+}
+p{
+    font-size: 30px;
+    color: orange;
+}
+a{
+     font-size: 30px;
+}
+img{
+width: 500px; /*todas as imagens terão 500xp de largura*/
+height: auto; /* mantém a proporção original */
+}
